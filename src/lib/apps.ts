@@ -434,10 +434,10 @@ export const apps: AppEntry[] = [
       },
       principles: [
         {
-          title: { TR: "Ölüm yok", EN: "No game over" },
+          title: { TR: "Ömrü senin elinde", EN: "Its life is in your hands" },
           body: {
-            TR: "Uzun süre ihmal edilirse Tuffi küsüp evden kaçar. Üç gün iz sürersin ve bir kartpostalla geri döner. Hiçbir şey kaybolmaz.",
-            EN: "Neglect it for too long and Tuffi sulks and runs away. Follow its trail for three days and it comes home with a postcard. Nothing is ever lost.",
+            TR: "Bakım hataları Tuffi'nin ömrünü kısaltır, bağınız uzatır. Uzun süre hiç bakılmazsa ölür; önce seni birkaç kez uyarır.",
+            EN: "Care mistakes shorten Tuffi's life and your bond extends it. With no care for too long it dies, but it warns you several times first.",
           },
         },
         {
@@ -492,8 +492,8 @@ export const apps: AppEntry[] = [
       eyebrow: { TR: "Yaşam evreleri", EN: "Life stages" },
       title: { TR: "Bir haftada yumurtadan yetişkine.", EN: "From egg to adult in a week." },
       body: {
-        TR: "Her evre gerçek zamanla ilerler. Ölüm yok; yetişkin Tuffi seninle süresiz yaşar.",
-        EN: "Every stage moves in real time. There is no game over; your adult Tuffi stays with you for good.",
+        TR: "Her evre gerçek zamanla ilerler. İyi bakılan bir Tuffi yaklaşık 45 gün yaşar; hatalar ömrünü kısaltır.",
+        EN: "Every stage moves in real time. A well-raised Tuffi lives about 45 days; mistakes shorten its life.",
       },
       steps: [
         { name: { TR: "Yumurta", EN: "Egg" }, detail: { TR: "10 dakika", EN: "10 minutes" } },
@@ -510,7 +510,7 @@ export const apps: AppEntry[] = [
         items: [
           { TR: "Bütün bakım, evrim ve koleksiyon", EN: "All care, evolution and collecting" },
           { TR: "Ana ekran ve kilit ekranı bileşenleri", EN: "Home Screen and Lock Screen widgets" },
-          { TR: "Kaçış ve İz Sürme macerası", EN: "The runaway and trail adventure" },
+          { TR: "Bakıcı ve günlere göre uyku saatleri", EN: "Pet sitter and per-day sleep hours" },
           { TR: "Nostalji teması", EN: "Nostalgia theme" },
           { TR: "Oynayarak kazanılan Yıldızlar", EN: "Stars you earn by playing" },
         ],
