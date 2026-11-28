@@ -412,8 +412,8 @@ export const apps: AppEntry[] = [
       EN: "The virtual pet in your pocket.",
     },
     description: {
-      TR: "Tuffi, telefonunda yaşayan minik bir sanal bebek. Onu besle, sev, oynat ve uyut; nasıl bakarsan öyle bir karaktere dönüşsün. Ana ekranında, kilit ekranında ve Dynamic Island'da hep yanında.",
-      EN: "Tuffi is a tiny virtual pet that lives on your phone. Feed it, pet it, play with it and tuck it in; it grows into whatever your care makes it. Always with you on your Home Screen, Lock Screen and in the Dynamic Island.",
+      TR: "Tuffi, telefonunda yaşayan minik bir sanal bebek. Onu besle, sev, oynat, numara öğret ve uyut; nasıl bakarsan öyle bir karaktere dönüşsün. Arkadaşının Tuffi'siyle buluştur. Ana ekranında, kilit ekranında ve Dynamic Island'da hep yanında.",
+      EN: "Tuffi is a tiny virtual pet that lives on your phone. Feed it, pet it, play with it, teach it tricks and tuck it in; it grows into whatever your care makes it. Meet a friend's Tuffi nearby. Always with you on your Home Screen, Lock Screen and in the Dynamic Island.",
     },
     appStoreId: "6837797845",
     appStoreCampaign: { pt: "128268626", ct: "web" },
@@ -421,7 +421,7 @@ export const apps: AppEntry[] = [
     category: { TR: "Oyunlar", EN: "Games" },
     accent: { from: "#5A3A2E", to: "#FFC8A2", glow: "rgba(255, 200, 162, 0.45)" },
     hasIcon: true, // Kodla çizilen bebek sprite'ından (OYUN/Tuffi/Tools/render_icon.py); son çizimle yenilenecek
-    screenshots: 6,
+    screenshots: 8,
     screenshotsEN: true,
     manifesto: {
       lead: {
@@ -436,8 +436,8 @@ export const apps: AppEntry[] = [
         {
           title: { TR: "Ömrü senin elinde", EN: "Its life is in your hands" },
           body: {
-            TR: "Bakım hataları Tuffi'nin ömrünü kısaltır, bağınız uzatır. Uzun süre hiç bakılmazsa ölür; önce seni birkaç kez uyarır.",
-            EN: "Care mistakes shorten Tuffi's life and your bond extends it. With no care for too long it dies, but it warns you several times first.",
+            TR: "Bakım hataları Tuffi'nin ömrünü kısaltır, bağınız uzatır. Uzun süre hiç bakılmazsa ya da hastalığı tedavi edilmezse ölür; önce seni birkaç kez uyarır.",
+            EN: "Care mistakes shorten Tuffi's life and your bond extends it. With no care for too long, or with an untreated illness, it dies, but it warns you several times first.",
           },
         },
         {
@@ -462,15 +462,16 @@ export const apps: AppEntry[] = [
         eyebrow: { TR: "Bakım", EN: "Care" },
         title: { TR: "Dört bar, bir küçük kalp.", EN: "Four bars, one tiny heart." },
         body: {
-          TR: "Tokluk, mutluluk, enerji ve temizlik gerçek zamanla akar; sen yokken de acıkır, sıkılır, uykusu gelir. Uyku saatlerini sen seçersin; gece o da uyur.",
-          EN: "Fullness, happiness, energy and cleanliness flow in real time; it gets hungry, bored and sleepy even while you're away. You pick the bedtime; at night it sleeps too.",
+          TR: "Tokluk, mutluluk, enerji ve temizlik gerçek zamanla akar; sen yokken de acıkır, sıkılır, uykusu gelir. Yaşı, kilosu ve terbiyesi tek ekranda. Uyku saatlerini gün gün sen seçersin; gece ışığını kapatırsın.",
+          EN: "Fullness, happiness, energy and cleanliness flow in real time; it gets hungry, bored and sleepy even while you're away. Age, weight and discipline on one screen. You set bedtimes day by day, and turn off the light at night.",
         },
         bullets: [
-          { TR: "Yemek, atıştırmalık, sevgi, oyun, uyku ve temizlik", EN: "Meals, snacks, cuddles, play, sleep and bath time" },
+          { TR: "Yemek, atıştırmalık, sevgi, oyun, uyku, temizlik ve ilaç", EN: "Meals, snacks, cuddles, play, sleep, bath time and medicine" },
+          { TR: "Atıştırmalık kilo aldırır, oyun kilo verdirir", EN: "Snacks add weight, play burns it" },
           { TR: "Başının üstündeki perçemden ruh halini okursun", EN: "Read its mood from the little tuft on its head" },
           { TR: "Nostalji teması: tek dokunuşla iki renkli LCD ekran", EN: "Nostalgia theme: a two-tone LCD screen in one tap" },
         ],
-        screen: 1,
+        screen: 2,
       },
       {
         id: "evolution",
@@ -482,10 +483,40 @@ export const apps: AppEntry[] = [
         },
         bullets: [
           { TR: "Neşeli ya da asi: genç evrede yol ayrılır", EN: "Cheerful or rebellious: the path splits in the teen stage" },
-          { TR: "Yıldız, Tombiş, Boynuzlu ve daha fazlası", EN: "Star, Chubby, Horned and more" },
+          { TR: "Yıldız, Tombiş, Boynuzlu, Atlet, Bilge ve gizli bir karakter", EN: "Star, Chubby, Horned, Athlete, Sage and one secret character" },
           { TR: "Yetişkini Anı Bahçesi'ne uğurla, yeni bir yumurtayla başka bir yol dene", EN: "Send your adult to the Memory Garden and try another path with a new egg" },
         ],
-        screen: 2,
+        screen: 6,
+      },
+      {
+        id: "play",
+        eyebrow: { TR: "Oyun", EN: "Play" },
+        title: { TR: "Oyna, çalıştır, numara öğret.", EN: "Play, train, teach tricks." },
+        body: {
+          TR: "Sağ mı sol mu oyununda 5 turda 3 doğru kazandırır. Refleks antrenmanı kalıcı güç verir. Tekrar ederek üç numara öğretirsin; öğrenince dokununca yapar.",
+          EN: "In left-or-right, 3 correct out of 5 wins. Reflex training builds permanent strength. Teach three tricks by repetition; once learned, it performs them when you tap it.",
+        },
+        bullets: [
+          { TR: "Sağ/sol tahmin oyunu", EN: "Left/right guessing game" },
+          { TR: "Refleks antrenmanı", EN: "Reflex training" },
+          { TR: "Otur, zıpla, dön", EN: "Sit, jump, spin" },
+        ],
+        screen: 4,
+      },
+      {
+        id: "meet",
+        eyebrow: { TR: "Buluşma", EN: "Meet" },
+        title: { TR: "İki telefon yan yana.", EN: "Two phones, side by side." },
+        body: {
+          TR: "Arkadaşının Tuffi'siyle buluş: internet, hesap ve sunucu gerekmez. Kısa bir dövüş, birlikte uyum oyunu, günlük hediye. İki yetişkin birlikte bir yumurta da yapabilir.",
+          EN: "Meet a friend's Tuffi: no internet, no account, no server. A short battle, a sync game together, a daily gift. Two adults can even make an egg together.",
+        },
+        bullets: [
+          { TR: "Güce dayalı 3 turluk dövüş; kimse zarar görmez", EN: "A 3-round battle based on strength; nobody gets hurt" },
+          { TR: "Birlikte uyum oyunu ve günlük hediye", EN: "A sync game together and a daily gift" },
+          { TR: "İki ebeveynli yumurta", EN: "An egg with two parents" },
+        ],
+        screen: 5,
       },
     ],
     milestones: {
@@ -500,7 +531,7 @@ export const apps: AppEntry[] = [
         { name: { TR: "Bebek", EN: "Baby" }, detail: { TR: "1 gün", EN: "1 day" } },
         { name: { TR: "Çocuk", EN: "Child" }, detail: { TR: "3 gün", EN: "3 days" } },
         { name: { TR: "Genç", EN: "Teen" }, detail: { TR: "4 gün", EN: "4 days" } },
-        { name: { TR: "Yetişkin", EN: "Adult" }, detail: { TR: "Süresiz", EN: "For good" } },
+        { name: { TR: "Yetişkin", EN: "Adult" }, detail: { TR: "Ömrünün sonuna dek", EN: "For the rest of its life" } },
       ],
       screen: 1,
     },
@@ -510,6 +541,8 @@ export const apps: AppEntry[] = [
         items: [
           { TR: "Bütün bakım, evrim ve koleksiyon", EN: "All care, evolution and collecting" },
           { TR: "Ana ekran ve kilit ekranı bileşenleri", EN: "Home Screen and Lock Screen widgets" },
+          { TR: "Mini oyunlar, antrenman ve numaralar", EN: "Mini games, training and tricks" },
+          { TR: "Arkadaşla buluşma, dövüş ve ortak yumurta", EN: "Meeting friends, battles and shared eggs" },
           { TR: "Bakıcı ve günlere göre uyku saatleri", EN: "Pet sitter and per-day sleep hours" },
           { TR: "Nostalji teması", EN: "Nostalgia theme" },
           { TR: "Oynayarak kazanılan Yıldızlar", EN: "Stars you earn by playing" },
@@ -534,6 +567,7 @@ export const apps: AppEntry[] = [
     privacy: [
       { TR: "Hesap oluşturma yok", EN: "No account needed" },
       { TR: "Sunucu yok, veri telefonunda", EN: "No server, data stays on your phone" },
+      { TR: "Buluşmalar iki telefon arasında doğrudan ve şifreli", EN: "Meetings run directly between two phones, encrypted" },
       { TR: "Reklam, izleme ve analitik yok", EN: "No ads, tracking or analytics" },
       { TR: "Satın alımları Apple yönetir", EN: "Purchases are handled by Apple" },
     ],
