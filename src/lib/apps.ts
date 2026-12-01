@@ -798,7 +798,7 @@ export const apps: AppEntry[] = [
     // Metinler PTCoach deposundaki docs/APP_STORE.md ile uyumlu. Abonelik fiyatı sitede yazılmaz.
     slug: "ptcoach",
     name: "PT Coach",
-    status: "coming-soon",
+    status: "live",
     tagline: {
       TR: "Kişisel antrenörler ve üyeleri için.",
       EN: "For personal trainers and their clients.",
@@ -807,7 +807,7 @@ export const apps: AppEntry[] = [
       TR: "PT Coach, kişisel antrenörlerin üyelerini, bireysel ve grup derslerini ve ödemelerini tek yerden yönettiği bir uygulama. Üyeler QR kod ile katılır, derse geldiğinde giriş QR'ını okutur; programını, ölçümlerini ve gelişimini kendi telefonundan takip eder. Sunucu yok: veriler eğitmenin kendi iCloud hesabında durur.",
       EN: "PT Coach lets personal trainers manage their clients, one-to-one and group sessions, and payments in one place. Clients join with a QR code, check in to a session by scanning their QR, and follow their program, measurements and progress on their own phone. No servers: data lives in the trainer's own iCloud account.",
     },
-    appStoreId: "6839493915", // Takes effect when status is "live"
+    appStoreId: "6839493915",
     platforms: ["iPhone"],
     category: { TR: "Sağlık ve Fitness", EN: "Health & Fitness" },
     accent: { from: "#10261A", to: "#C6FF3D", glow: "rgba(198, 255, 61, 0.40)" },
