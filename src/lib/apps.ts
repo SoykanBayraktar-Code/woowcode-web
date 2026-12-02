@@ -412,8 +412,8 @@ export const apps: AppEntry[] = [
       EN: "The virtual pet in your pocket.",
     },
     description: {
-      TR: "Tuffi, telefonunda yaşayan minik bir sanal bebek. Onu besle, sev, oynat, numara öğret ve uyut; nasıl bakarsan öyle bir karaktere dönüşsün. Arkadaşının Tuffi'siyle buluştur. Ana ekranında, kilit ekranında ve Dynamic Island'da hep yanında.",
-      EN: "Tuffi is a tiny virtual pet that lives on your phone. Feed it, pet it, play with it, teach it tricks and tuck it in; it grows into whatever your care makes it. Meet a friend's Tuffi nearby. Always with you on your Home Screen, Lock Screen and in the Dynamic Island.",
+      TR: "Tuffi, telefonunda yaşayan minik bir sanal bebek. Onu besle, sev, akıl ve hafıza oyunları oyna, numara öğret ve uyut; nasıl bakarsan öyle bir karaktere dönüşsün. Arkadaşının Tuffi'siyle düello yap. Ana ekranında, kilit ekranında ve Dynamic Island'da hep yanında.",
+      EN: "Tuffi is a tiny virtual pet that lives on your phone. Feed it, pet it, play brain and memory games, teach it tricks and tuck it in; it grows into whatever your care makes it. Duel a friend's Tuffi nearby. Always with you on your Home Screen, Lock Screen and in the Dynamic Island.",
     },
     appStoreId: "6837797845",
     appStoreCampaign: { pt: "128268626", ct: "web" },
@@ -462,12 +462,13 @@ export const apps: AppEntry[] = [
         eyebrow: { TR: "Bakım", EN: "Care" },
         title: { TR: "Dört bar, bir küçük kalp.", EN: "Four bars, one tiny heart." },
         body: {
-          TR: "Tokluk, mutluluk, enerji ve temizlik gerçek zamanla akar; sen yokken de acıkır, sıkılır, uykusu gelir. Yaşı, kilosu ve terbiyesi tek ekranda. Uyku saatlerini gün gün sen seçersin; gece ışığını kapatırsın.",
-          EN: "Fullness, happiness, energy and cleanliness flow in real time; it gets hungry, bored and sleepy even while you're away. Age, weight and discipline on one screen. You set bedtimes day by day, and turn off the light at night.",
+          TR: "Tokluk, mutluluk, enerji ve temizlik gerçek zamanla akar; sen yokken de acıkır, sıkılır, uykusu gelir. Yaşı, kilosu ve terbiyesi tek ekranda. Uyku saatlerini gün gün sen seçersin; gece ışığını kapatırsın. Uyurken onu rahat bırak: gece uyandırmak ömrünü kısaltır.",
+          EN: "Fullness, happiness, energy and cleanliness flow in real time; it gets hungry, bored and sleepy even while you're away. Age, weight and discipline on one screen. You set bedtimes day by day, and turn off the light at night. Let it sleep: waking it at night shortens its life.",
         },
         bullets: [
           { TR: "Yemek, atıştırmalık, sevgi, oyun, uyku, temizlik ve ilaç", EN: "Meals, snacks, cuddles, play, sleep, bath time and medicine" },
           { TR: "Atıştırmalık kilo aldırır, oyun kilo verdirir", EN: "Snacks add weight, play burns it" },
+          { TR: "Kir, bekleyen kaka ve sevmediği yemek hasta eder", EN: "Dirt, waiting messes and foods it dislikes make it sick" },
           { TR: "Başının üstündeki perçemden ruh halini okursun", EN: "Read its mood from the little tuft on its head" },
           { TR: "Nostalji teması: tek dokunuşla iki renkli LCD ekran", EN: "Nostalgia theme: a two-tone LCD screen in one tap" },
         ],
@@ -491,13 +492,13 @@ export const apps: AppEntry[] = [
       {
         id: "play",
         eyebrow: { TR: "Oyun", EN: "Play" },
-        title: { TR: "Oyna, çalıştır, numara öğret.", EN: "Play, train, teach tricks." },
+        title: { TR: "Akıl ve hafıza oyunları.", EN: "Brain and memory games." },
         body: {
-          TR: "Sağ mı sol mu oyununda 5 turda 3 doğru kazandırır. Refleks antrenmanı kalıcı güç verir. Tekrar ederek üç numara öğretirsin; öğrenince dokununca yapar.",
-          EN: "In left-or-right, 3 correct out of 5 wins. Reflex training builds permanent strength. Teach three tricks by repetition; once learned, it performs them when you tap it.",
+          TR: "Dört oyun: Eşini bul, Sırayı tekrarla, Farklı olanı bul ve Hangi kapta? Kazandıkça Yıldız toplarsın. Refleks antrenmanı kalıcı güç verir; tekrar ederek üç numara öğretirsin.",
+          EN: "Four games: Find the pairs, Repeat the order, Spot the odd one and Which cup? Wins earn Stars. Reflex training builds permanent strength, and you teach three tricks by repetition.",
         },
         bullets: [
-          { TR: "Sağ/sol tahmin oyunu", EN: "Left/right guessing game" },
+          { TR: "Hafıza, dikkat ve takip oyunları", EN: "Memory, attention and tracking games" },
           { TR: "Refleks antrenmanı", EN: "Reflex training" },
           { TR: "Otur, zıpla, dön", EN: "Sit, jump, spin" },
         ],
@@ -508,12 +509,12 @@ export const apps: AppEntry[] = [
         eyebrow: { TR: "Buluşma", EN: "Meet" },
         title: { TR: "İki telefon yan yana.", EN: "Two phones, side by side." },
         body: {
-          TR: "Arkadaşının Tuffi'siyle buluş: internet, hesap ve sunucu gerekmez. Kısa bir dövüş, birlikte uyum oyunu, günlük hediye. İki yetişkin birlikte bir yumurta da yapabilir.",
-          EN: "Meet a friend's Tuffi: no internet, no account, no server. A short battle, a sync game together, a daily gift. Two adults can even make an egg together.",
+          TR: "Arkadaşının Tuffi'siyle buluş: internet, hesap ve sunucu gerekmez. Tur tur oynanan bir dövüş, hafıza ve göz düelloları, günlük hediye. İki yetişkin birlikte bir yumurta da yapabilir.",
+          EN: "Meet a friend's Tuffi: no internet, no account, no server. A battle played out round by round, memory and sharp-eye duels, a daily gift. Two adults can even make an egg together.",
         },
         bullets: [
           { TR: "Güce dayalı 3 turluk dövüş; kimse zarar görmez", EN: "A 3-round battle based on strength; nobody gets hurt" },
-          { TR: "Birlikte uyum oyunu ve günlük hediye", EN: "A sync game together and a daily gift" },
+          { TR: "Hafıza ve göz düelloları, günlük hediye", EN: "Memory and sharp-eye duels, a daily gift" },
           { TR: "İki ebeveynli yumurta", EN: "An egg with two parents" },
         ],
         screen: 5,
